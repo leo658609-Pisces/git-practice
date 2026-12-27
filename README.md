@@ -1,2 +1,12 @@
-# git-practice
-Git branch and pull request practice for OSSDT
+# Git 协作练习
+
+这个仓库用于练习功能分支、Pull Request 和合并冲突处理。
+
+## 练习流程
+
+1. 从 main 建立功能分支，分两次提交练习说明和检查清单。
+2. 检查 Pull Request 的文件差异，合并后同步 main。
+3. 两位参与者从同一版 practice.md 出发，分别编辑同一行。
+4. 在本地合并并检查冲突，记录取舍，合并后核对最终文件。
+
+协作前先确认双方使用的基础提交相同。保留原始提交和讨论记录，便于追溯修改。
